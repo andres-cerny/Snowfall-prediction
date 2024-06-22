@@ -17,7 +17,7 @@ def tsplot(y, lags=15):
     
     # ts plot
     y.plot(ax=ts_ax)
-    ts_ax.set_title('Time series');
+    ts_ax.set_title('Time series')
     
     # acf, pacf
     plot_acf(y, lags=lags, ax=acf_ax, alpha=0.5)
