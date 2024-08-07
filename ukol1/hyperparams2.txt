@@ -1,0 +1,150 @@
+Currently training:
+Hidden state size: 265
+Number of Layers: 2
+Optimizer: adam
+Min training data RMSE for this configuration: 2.9246182441711426
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 2
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.841580629348755
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 2
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.939643621444702
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 2
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.8941943645477295
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 3
+Optimizer: adam
+Min training data RMSE for this configuration: 2.650465250015259
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 3
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.5833401679992676
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 3
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.6583564281463623
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 3
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.7001423835754395
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 4
+Optimizer: adam
+Min training data RMSE for this configuration: 2.6149027347564697
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 4
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.746603012084961
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 4
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.5897858142852783
+
+Currently training:
+Hidden state size: 265
+Number of Layers: 4
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.5552122592926025
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 2
+Optimizer: adam
+Min training data RMSE for this configuration: 2.655182361602783
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 2
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.6915855407714844
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 2
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.719698905944824
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 2
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.770381212234497
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 3
+Optimizer: adam
+Min training data RMSE for this configuration: 2.568905830383301
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 3
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.7187557220458984
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 3
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.7106540203094482
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 3
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.6700315475463867
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 4
+Optimizer: adam
+Min training data RMSE for this configuration: 2.5585408210754395
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 4
+Optimizer: adagrad
+Min training data RMSE for this configuration: 2.5665128231048584
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 4
+Optimizer: rmsprop
+Min training data RMSE for this configuration: 2.677579164505005
+
+Currently training:
+Hidden state size: 512
+Number of Layers: 4
+Optimizer: nadam
+Min training data RMSE for this configuration: 2.64225172996521
+
+Params with the best RMSE are:
+Hidden state size: 265
+Number of Layers: 4
+Optimizer: nadam
+
+With a RMSE of: 2.5552122592926025
