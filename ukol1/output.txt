@@ -1,0 +1,29 @@
+Performing stepwise search to minimize bic
+ ARIMA(0,1,0)(0,0,0)[52] intercept   : BIC=25032.326, Time=0.08 sec
+ ARIMA(1,1,0)(1,0,0)[52] intercept   : BIC=24706.878, Time=12.41 sec
+ ARIMA(0,1,1)(0,0,1)[52] intercept   : BIC=24696.722, Time=12.39 sec
+ ARIMA(0,1,0)(0,0,0)[52]             : BIC=25024.248, Time=0.04 sec
+ ARIMA(0,1,1)(0,0,0)[52] intercept   : BIC=24713.376, Time=0.23 sec
+ ARIMA(0,1,1)(1,0,1)[52] intercept   : BIC=inf, Time=47.86 sec
+ ARIMA(0,1,1)(0,0,2)[52] intercept   : BIC=24700.467, Time=158.23 sec
+ ARIMA(0,1,1)(1,0,0)[52] intercept   : BIC=24694.716, Time=10.79 sec
+ ARIMA(0,1,1)(2,0,0)[52] intercept   : BIC=24697.402, Time=178.19 sec
+ ARIMA(0,1,1)(2,0,1)[52] intercept   : BIC=inf, Time=818.07 sec
+ ARIMA(0,1,0)(1,0,0)[52] intercept   : BIC=24972.168, Time=18.00 sec
+ ARIMA(1,1,1)(1,0,0)[52] intercept   : BIC=24700.804, Time=41.40 sec
+ ARIMA(0,1,2)(1,0,0)[52] intercept   : BIC=24700.870, Time=47.62 sec
+ ARIMA(1,1,2)(1,0,0)[52] intercept   : BIC=24708.856, Time=104.88 sec
+ ARIMA(0,1,1)(1,0,0)[52]             : BIC=24686.638, Time=5.87 sec
+ ARIMA(0,1,1)(0,0,0)[52]             : BIC=24705.298, Time=0.33 sec
+ ARIMA(0,1,1)(2,0,0)[52]             : BIC=24689.324, Time=147.06 sec
+ ARIMA(0,1,1)(1,0,1)[52]             : BIC=inf, Time=97.20 sec
+ ARIMA(0,1,1)(0,0,1)[52]             : BIC=24688.643, Time=8.34 sec
+ ARIMA(0,1,1)(2,0,1)[52]             : BIC=inf, Time=1197.88 sec
+ ARIMA(0,1,0)(1,0,0)[52]             : BIC=24964.090, Time=1.62 sec
+ ARIMA(1,1,1)(1,0,0)[52]             : BIC=24692.726, Time=3.07 sec
+ ARIMA(0,1,2)(1,0,0)[52]             : BIC=24692.791, Time=3.15 sec
+ ARIMA(1,1,0)(1,0,0)[52]             : BIC=24698.800, Time=2.46 sec
+ ARIMA(1,1,2)(1,0,0)[52]             : BIC=24700.778, Time=8.70 sec
+
+Best model:  ARIMA(0,1,1)(1,0,0)[52]          
+Total fit time: 2926.561 seconds
